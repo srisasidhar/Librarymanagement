@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #121212;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            color: #00adb5;
+        }
+
+        form {
+            margin: 20px auto;
+            padding: 20px;
+            background: #1e1e1e;
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            padding: 10px;
+            width: 95%;
+            background: #00adb5;
+            border: none;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #444;
+        }
+
+        th {
+            background: #00adb5;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>📚 Library Management System</h1>
+
+<!-- ADD BOOK -->
+<form action="addBook" method="post">
+    <h3>Add Book</h3>
+
+    <input type="text" name="book" placeholder="Book Name" required>
+    <input type="number" name="rack" placeholder="Rack Number" required>
+    <input type="text" name="student" placeholder="Student Name" required>
+
+    <button type="submit">Add Book</button>
+</form>
+
+<!-- VIEW BOOKS -->
+<form action="viewBooks" method="get">
+    <button type="submit">View Books</button>
+</form>
+
+<!-- UPDATE BOOK -->
+<form action="updateBook" method="post">
+    <h3>Update Book</h3>
+
+    <input type="number" name="id" placeholder="Book ID" required>
+    <input type="text" name="student" placeholder="New Student Name" required>
+
+    <button type="submit">Update</button>
+</form>
+
+<!-- DELETE BOOK -->
+<form action="deleteBook" method="post">
+    <h3>Delete Book</h3>
+
+    <input type="number" name="id" placeholder="Book ID" required>
+
+    <button type="submit">Delete</button>
+</form>
+
+</body>
+</html>
